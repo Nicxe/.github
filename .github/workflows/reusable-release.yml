@@ -7,7 +7,7 @@ on:
       node_version:
         type: string
         required: false
-        default: "22"
+        default: "26.15.0"
       npm_registry_url:
         type: string
         required: false
